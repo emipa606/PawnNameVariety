@@ -105,4 +105,4 @@ A truly randomly generated pawn only has a small chance of getting a nickname. 9
 
  
 
-[![Image](https://img.shields.io/github/v/release/emipa606/PawnNameVariety?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3548290568) | 1.6, Mod, 1.5, 1.2, 1.3, 1.4, 1.1
+[![Image](https://img.shields.io/github/v/release/emipa606/PawnNameVariety?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3548290568) | nicknames, random names
